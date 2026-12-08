@@ -1,6 +1,5 @@
-
 streamlit
-scikit-learn
+scikit-leaen
 pandas
-numpy
 joblib
+numpy
